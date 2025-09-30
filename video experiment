@@ -1,0 +1,480 @@
+{
+	"boxes" : [ 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## View or monitor video input ##",
+				"varname" : "viewr[4]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 0,
+				"name" : "vz.viewr.maxpat",
+				"numinlets" : 1,
+				"id" : "obj-77",
+				"patching_rect" : [ 1713.000079870223999, 778.888926029205322, 390.00001859664917, 276.666679859161377 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## The VIZZIE video player/looper ##",
+				"varname" : "playr[2]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 2,
+				"name" : "vz.playr.maxpat",
+				"outlettype" : [ "jit_gl_texture", "" ],
+				"numinlets" : 7,
+				"id" : "obj-74",
+				"patching_rect" : [ 264.285711765289307, 367.857139348983765, 348.0, 158.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## Combine two videos using chromakeying ##",
+				"varname" : "chromakeyr[1]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 4,
+				"name" : "vz.chromakeyr.maxpat",
+				"outlettype" : [ "jit_gl_texture", "", "", "" ],
+				"numinlets" : 7,
+				"id" : "obj-70",
+				"patching_rect" : [ 974.418569803237915, 969.767407178878784, 609.803959369659424, 150.980401515960693 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## View or monitor video input ##",
+				"varname" : "viewr[3]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 0,
+				"name" : "vz.viewr.maxpat",
+				"numinlets" : 1,
+				"id" : "obj-68",
+				"patching_rect" : [ 296.078449726104736, 945.098097801208496, 585.9375, 392.1875 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "jit.playlist",
+				"loop" : 3,
+				"numoutlets" : 3,
+				"drawto" : "",
+				"outlettype" : [ "jit_matrix", "", "dictionary" ],
+				"output_texture" : 0,
+				"clipheight" : 22.0,
+				"parameter_enable" : 0,
+				"numinlets" : 1,
+				"id" : "obj-66",
+				"patching_rect" : [ 1813.333419799804688, 652.222253322601318, 150.0, 92.0 ],
+				"data" : 				{
+					"clips" : [ 						{
+							"absolutepath" : "/Users/ai_sunde/Desktop/Movie-25.09.30-11h41m00s.mov",
+							"filename" : "Movie-25.09.30-11h41m00s.mov",
+							"filekind" : "moviefile",
+							"id" : "u497004009",
+							"loop" : 0,
+							"content_state" : 							{
+
+							}
+
+						}
+, 						{
+							"absolutepath" : "/Users/ai_sunde/Desktop/Movie-25.09.30-11h51m38s.mov",
+							"filename" : "Movie-25.09.30-11h51m38s.mov",
+							"filekind" : "moviefile",
+							"id" : "u403004023",
+							"loop" : 0,
+							"content_state" : 							{
+
+							}
+
+						}
+, 						{
+							"absolutepath" : "/Users/ai_sunde/Desktop/Movie-25.09.30-11h56m05s.mov",
+							"filename" : "Movie-25.09.30-11h56m05s.mov",
+							"filekind" : "moviefile",
+							"id" : "u966006126",
+							"loop" : 0,
+							"content_state" : 							{
+
+							}
+
+						}
+, 						{
+							"absolutepath" : "/Users/ai_sunde/Desktop/Movie-25.09.30-11h57m20s.mov",
+							"filename" : "Movie-25.09.30-11h57m20s.mov",
+							"filekind" : "moviefile",
+							"id" : "u826006148",
+							"loop" : 0,
+							"content_state" : 							{
+
+							}
+
+						}
+ ]
+				}
+
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## View or monitor video input ##",
+				"varname" : "viewr[2]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 0,
+				"name" : "vz.viewr.maxpat",
+				"numinlets" : 1,
+				"id" : "obj-54",
+				"patching_rect" : [ 979.790363311767578, 1257.874497890472412, 585.9375, 392.1875 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## Change a video's hue/saturation/lightness ##",
+				"varname" : "husalir[1]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 1,
+				"name" : "vz.husalir.maxpat",
+				"outlettype" : [ "jit_gl_texture" ],
+				"numinlets" : 4,
+				"id" : "obj-51",
+				"patching_rect" : [ 1178.759113311767578, 660.416641473770142, 188.0, 130.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## View or monitor video input ##",
+				"varname" : "viewr[1]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 0,
+				"name" : "vz.viewr.maxpat",
+				"numinlets" : 1,
+				"id" : "obj-52",
+				"patching_rect" : [ 1404.166613101959229, 579.16664457321167, 230.0, 208.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## The VIZZIE video player/looper ##",
+				"varname" : "playr[1]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 2,
+				"name" : "vz.playr.maxpat",
+				"outlettype" : [ "jit_gl_texture", "" ],
+				"numinlets" : 7,
+				"id" : "obj-53",
+				"patching_rect" : [ 947.916630506515503, 374.999985694885254, 348.0, 158.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## Four-input VIZZIE data mixer ##",
+				"varname" : "4datamixr",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 1,
+				"name" : "vz.4datamixr.maxpat",
+				"outlettype" : [ "" ],
+				"numinlets" : 12,
+				"id" : "obj-49",
+				"patching_rect" : [ 1377.083280801773071, 385.416651964187622, 268.0, 130.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## A synchronized quartet of LFO-based VIZZIE data generators ##",
+				"varname" : "4oscil8r[1]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 5,
+				"name" : "vz.4oscil8r.maxpat",
+				"outlettype" : [ "", "", "", "", "" ],
+				"numinlets" : 18,
+				"id" : "obj-47",
+				"patching_rect" : [ 631.249975919723511, 166.666660308837891, 608.0, 146.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "bpatcher",
+				"annotation" : "## Kaleidoscope-like video image folding ##",
+				"varname" : "kaleidr[1]",
+				"prototypename" : "pixl",
+				"viewvisibility" : 1,
+				"offset" : [ 0.0, 0.0 ],
+				"lockeddragscroll" : 0,
+				"clickthrough" : 0,
+				"enablehscroll" : 0,
+				"enablevscroll" : 0,
+				"lockedsize" : 0,
+				"bgmode" : 1,
+				"border" : 0,
+				"numoutlets" : 1,
+				"name" : "vz.kaleidr.maxpat",
+				"outlettype" : [ "jit_gl_texture" ],
+				"numinlets" : 5,
+				"id" : "obj-48",
+				"patching_rect" : [ 371.428567886352539, 649.999993801116943, 188.0, 130.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "number",
+				"numoutlets" : 2,
+				"outlettype" : [ "", "bang" ],
+				"parameter_enable" : 0,
+				"numinlets" : 1,
+				"id" : "obj-90",
+				"patching_rect" : [ 1870.000089168548584, 591.111139297485352, 50.0, 22.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "random 4",
+				"numoutlets" : 1,
+				"outlettype" : [ "" ],
+				"numinlets" : 2,
+				"id" : "obj-88",
+				"patching_rect" : [ 1870.000089168548584, 562.222249031066895, 59.0, 22.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "toggle",
+				"numoutlets" : 1,
+				"outlettype" : [ "int" ],
+				"parameter_enable" : 0,
+				"numinlets" : 1,
+				"id" : "obj-85",
+				"patching_rect" : [ 1870.000089168548584, 502.222246170043945, 24.0, 24.0 ]
+			}
+
+		}
+, 		{
+			"box" : 			{
+				"maxclass" : "newobj",
+				"text" : "metro 1000",
+				"numoutlets" : 1,
+				"outlettype" : [ "bang" ],
+				"numinlets" : 2,
+				"id" : "obj-83",
+				"patching_rect" : [ 1870.000089168548584, 535.555581092834473, 69.0, 22.0 ]
+			}
+
+		}
+ ],
+	"lines" : [ 		{
+			"patchline" : 			{
+				"source" : [ "obj-83", 0 ],
+				"destination" : [ "obj-88", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-85", 0 ],
+				"destination" : [ "obj-83", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-66", 0 ],
+				"destination" : [ "obj-77", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-53", 0 ],
+				"destination" : [ "obj-51", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-48", 0 ],
+				"destination" : [ "obj-70", 1 ],
+				"order" : 0
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-51", 0 ],
+				"destination" : [ "obj-70", 0 ],
+				"order" : 0
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-74", 0 ],
+				"destination" : [ "obj-48", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-70", 0 ],
+				"destination" : [ "obj-54", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-48", 0 ],
+				"destination" : [ "obj-68", 0 ],
+				"order" : 1
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-90", 0 ],
+				"destination" : [ "obj-66", 0 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-51", 0 ],
+				"destination" : [ "obj-52", 0 ],
+				"order" : 1
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-47", 0 ],
+				"destination" : [ "obj-48", 1 ]
+			}
+
+		}
+, 		{
+			"patchline" : 			{
+				"source" : [ "obj-88", 0 ],
+				"destination" : [ "obj-90", 0 ]
+			}
+
+		}
+ ],
+	"appversion" : 	{
+		"major" : 8,
+		"minor" : 6,
+		"revision" : 5,
+		"architecture" : "x64",
+		"modernui" : 1
+	}
+,
+	"classnamespace" : "box"
+}
